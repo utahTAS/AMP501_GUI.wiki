@@ -1,0 +1,1 @@
+Here are things about how the site config file is made and used
