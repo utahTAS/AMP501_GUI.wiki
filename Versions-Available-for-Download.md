@@ -1,1 +1,1 @@
-Updates as things get slightly more useful
+Version 1 is live and ready for use on 64-bit Windows 10! Feel to download if you are running other versions of windows, and report any bugs to the 'Issues' tab here on GitHub.
